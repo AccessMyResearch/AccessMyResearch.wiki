@@ -1,0 +1,1 @@
+Dock is used to quickly and easily create isolated environments with all of the required NodeJS dependencies. It ensures that all developers have a compatible and dependency-synchronized environment, and more importantly that the server can quickly spawn proper environments to execute the NodeJS code.
