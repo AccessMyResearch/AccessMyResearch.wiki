@@ -1,0 +1,1 @@
+Amazon Web Services (AWS) is a platform with a variety of products. The AccessMyResearch project uses a variety of these products for website hosting, account authentication, and other features.
