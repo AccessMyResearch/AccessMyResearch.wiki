@@ -104,9 +104,9 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 * __[Vue-ChartJS](https://vue-chartjs.org/guide) (3.5.1)__
   * This dependency is used by the bar chart and line chart components, but these are currently unused in the project.  Perhaps, if the website ever needs to display a bar or line chart this dependency will come in handy.
 * __[Chart.js](https://www.chartjs.org/docs/latest) (2.9.4)__
-  * This dependency is used by the chart component, although this component is currently unused in the project. Perhaps, if the website ever needs to display a chart this dependency will come in handy
+  * This dependency is used by the chart component, although this component is currently unused in the project. Perhaps, if the website ever needs to display a chart this dependency will come in handy.
 * __[NoUISlider](https://refreshless.com/nouislider) (12.1.0)__
-  * This dependency is used by the BaseSlider component, although this component is currently unused in the project in favor of the Vue Slider from Vue-slider-component
+  * This dependency is used by the BaseSlider component, although this component is currently unused in the project in favor of the Vue Slider from Vue-slider-component.
 # Server Dependencies
 * __[Redis](https://www.npmjs.com/package/redis) (3.0.2)__
   * Handles connected clients and may be used to implement caching in the future.
