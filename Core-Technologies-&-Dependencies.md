@@ -10,7 +10,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * The fundamental framework powering the majority of the AccessMyResearch project
   * Required to use Vue.js from the command-line
 # Web App Dependencies
-## Core
+### Core
 * __[Vue](https://vuejs.org/v2/guide) (2.6.12)__
   * This is the framework used by the AccessMyResearch project. It is used to declaratively render data to the DOM.
 * __[Vue-Router](https://github.com/NodeRedis/node-redis) (3.4.9)__
@@ -113,3 +113,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * Express is used for routing on the server instead of Vue-router like in the web app.
 * __[Body-Parser](https://github.com/expressjs/body-parser) (1.19.0)__
   * Body Parser is used for parsing JSON files on the server.
+# What's Next?
+1. **[Containerized Virtualization with Docker](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Containerized-virtualization-with-Docker)**
+1. **[Server Hosting by AWS](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Server-Hosting-by-AWS)**
+1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
