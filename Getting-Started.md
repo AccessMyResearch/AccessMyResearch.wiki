@@ -1,1 +1,27 @@
-As the AccessMyResearch project grows in size and scope, so does its codebase. To keep this codebase readable and maintainable, there are a few important considerations to make when contributing to the project.
+# Getting Started in the CLI 
+1. Clone the code from the github repo (https://github.com/AccessMyResearch/AccessMyResearch.git)
+1. From the AccessMyResearch (root) directory, run "``npm install``"
+1. Run "``npm install @vue/cli -g``" to install the Vue CLI
+1. Next, run "``npm run dev``" to build and test the code
+# Useful Commands
+1. ``npm install`` - Installs all dependencies
+1. ``npm ci`` - Removes all dependencies and installs them all cleanly
+1. ``npm run build`` - Builds the code
+1. ``npm run dev`` - Automatically builds all changes & runs the code locally/on network
+1. ``npm test`` - Runs the code test suites (with Jest)
+1. ``npm run serve`` - Serves the code (not going to be useful for a while)
+1. ``npm run lint`` - Starts the Vue linter
+# Getting Started with Docker
+1. You'll need to [install docker](https://docs.docker.com/get-docker)
+1. Run ``docker-compose up -d --build`` from the base directory containing the dockerfile file
+1. Check ``docker ps`` and see it running! You should be able to access at 127.0.0.1:8080
+# What's Next?
+1. **[Familiarize yourself with our frameworks and dependencies](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies)**
+1. **[Read some tips for contributing code](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
+1. **[About Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
+# Original Template Information
+BootstrapVue Argon Dashboard is built with over 100 individual components, giving you the freedom of choosing and combining. All components can take variations in color, that you can easily modify using SASS files.
+You will save a lot of time going from prototyping to full-functional code, because all elements are implemented. This Dashboard is coming with pre-built examples, so the development process is seamless, switching from our pages to the real website is very easy to be done.
+Every element has multiple states for colors, styles, hover, focus, that you can easily access and use.
+- Copyright 2020 Creative Tim (https://www.creative-tim.com/?ref=bvad-github-readme)
+- Licensed under MIT (https://github.com/creativetimofficial/vue-argon-dashboard/blob/master/LICENSE.md)
