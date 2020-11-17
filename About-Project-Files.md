@@ -1,0 +1,184 @@
+# Introduction
+Just like most websites these days, our codebase is developed using a combination of three main different types of files: markup, code, and styling. In a more "vanilla" website, this would look like HTML, JavaScript, & CSS. However, in our web app, this looks more like Vue, JavaScript, & SCSS.
+This is because our web application actually uses the Vue.js framework rather than just plain HTML, and with that comes different layouts for the JavaScript files as well (split into methods, data, functions, etc.). Finally, through the use of a Sass-Loader, .SCSS files can be used instead of .CSS for their ability to use variables, nested rules, mixins, and more.
+# File Structure
+```
+|-- Access My Research
+    |-- .dockerignore
+    |-- .editorconfig
+    |-- .eslintrc.js
+    |-- .gitattributes
+    |-- .gitignore
+    |-- .graphqlconfig.yml
+    |-- .postcssrc
+    |-- babel.config.js
+    |-- docker-compose.yml
+    |-- dockerfile
+    |-- package.json
+    |-- README.md
+    |-- vue.config
+    |-- config
+    |   |-- elastic.js
+    |   |-- logstash.conf
+    |   |-- redis.conf
+    |-- public
+    |   |-- favicon.png
+    |   |-- index.html
+    |   |-- img
+    |   |   |-- brand
+    |   |   |   |-- orange.png
+    |   |   |   |-- white.png
+    |   |   |-- SSO
+    |   |   |   |-- google.svg
+    |   |   |   |-- linkedin.svg
+    |   |   |-- theme
+    |   |   |   |-- **Placeholder images**
+    |-- server
+    |   |-- app.js
+    |   |-- dockerfile-server
+    |   |-- package.json
+    |-- src
+        |-- App.vue
+        |-- aws-exports.js
+        |-- config.js
+        |-- main.js
+        |-- polyfills.js
+        |-- store.js
+        |-- assets
+        |   |-- scss
+        |   |   |-- argon.scss
+        |   |   |-- core
+        |   |   |   |-- **Scss assets**
+        |   |   |-- custom
+        |   |   |   |-- **Scss assets**
+        |-- components
+        |   |-- Badge.vue
+        |   |-- BaseAlert.vue
+        |   |-- BaseButton.vue
+        |   |-- BaseDropdown.vue
+        |   |-- BaseHeader.vue
+        |   |-- BasePagination.vue
+        |   |-- BaseProgress.vue
+        |   |-- BaseSlider.vue
+        |   |-- BaseTable.vue
+        |   |-- ButtonCheckbox.vue
+        |   |-- ButtonRadioGroup.vue
+        |   |-- CloseButton.vue
+        |   |-- index.js
+        |   |-- LoadingPanel.vue
+        |   |-- Modal.vue
+        |   |-- NavbarToggleButton.vue
+        |   |-- Breadcrumb
+        |   |   |-- Breadcrumb.vue
+        |   |   |-- BreadcrumbItem.vue
+        |   |   |-- RouteBreadcrumb.vue
+        |   |-- Cards
+        |   |   |-- Card.vue
+        |   |   |-- StatsCard.vue
+        |   |-- Charts
+        |   |   |-- BarChart.js
+        |   |   |-- config.js
+        |   |   |-- globalOptionsMixin.js
+        |   |   |-- LineChart.js
+        |   |   |-- optionHelpers.js
+        |   |   |-- roundedCornersExtension.js
+        |   |-- Collapse
+        |   |   |-- Collapse.vue
+        |   |   |-- CollapseItem.vue
+        |   |-- Inputs
+        |   |   |-- BaseCheckbox.vue
+        |   |   |-- BaseInput.vue
+        |   |   |-- BaseRadio.vue
+        |   |-- Interests
+        |   |   |-- InterestCategory.vue
+        |   |   |-- InterestTopics.vue
+        |   |-- Navbar
+        |   |   |-- BaseNav.vue
+        |   |   |-- NavbarToggleButton.vue
+        |   |-- NotificationPlugin
+        |   |   |-- index.js
+        |   |   |-- Notification.vue
+        |   |   |-- Notifications.vue
+        |   |-- Settings
+        |   |   |-- ManageIgnoredUsersTab.vue
+        |   |-- SidebarPlugin
+        |   |   |-- index.js
+        |   |   |-- SideBar.vue
+        |   |   |-- SidebarItem.vue
+        |   |-- Tabs
+        |   |   |-- Tab.vue
+        |   |   |-- Tabs.vue
+        |-- directives
+        |   |-- click-outside.js
+        |-- graphql
+        |   |-- mutations.js
+        |   |-- queries.js
+        |   |-- schema.json
+        |   |-- subscriptions.js
+        |-- plugins
+        |   |-- dashboard-plugin.js
+        |   |-- globalComponents.js
+        |   |-- globalDirectives.js
+        |-- routes
+        |   |-- router.js
+        |   |-- routes.js
+        |-- util
+        |   |-- throttle.js
+        |   |-- upload.js
+        |-- views
+            |-- About.vue
+            |-- Activity.vue
+            |-- Ask.vue
+            |-- Collections.vue
+            |-- Contact.vue
+            |-- Donate.vue
+            |-- Help.vue
+            |-- Home.vue
+            |-- Messages.vue
+            |-- NotFoundPage.vue
+            |-- Notifications.vue
+            |-- Projects.vue
+            |-- Requests.vue
+            |-- SearchHistory.vue
+            |-- SearchResults.vue
+            |-- Settings.vue
+            |-- Updates.vue
+            |-- Upload.vue
+            |-- Dashboard
+            |   |-- PageVisitsTable.vue
+            |   |-- SocialTrafficTable.vue
+            |-- Layout
+            |   |-- Content.vue
+            |   |-- ContentFooter.vue
+            |   |-- DashboardLayout.vue
+            |   |-- DashboardNavbar.vue
+            |   |-- PopupCard.vue
+            |-- Pages
+            |   |-- AddRemoveUsers.vue
+            |   |-- AuthLayout.vue
+            |   |-- CodeVerification.vue
+            |   |-- ForgotPassword.vue
+            |   |-- Interests.vue
+            |   |-- Login.vue
+            |   |-- Register.vue
+            |   |-- SuggestedPeople.vue
+            |   |-- UserProfile.vue
+            |   |-- UserProfile
+            |   |   |-- EditProfileForm.vue
+            |   |   |-- UserActionsDropdown.vue
+            |   |   |-- UserCard.vue
+            |-- SettingsTabs
+            |   |-- Account.vue
+            |   |-- Display.vue
+            |   |-- Localization.vue
+            |   |-- Payment.vue
+            |   |-- Privacy.vue
+            |   |-- Security.vue
+            |-- Tables
+                |-- articles.js
+                |-- collections.js
+                |-- LightTable.vue
+                |-- projects.js
+                |-- users.js
+```
+Don't be discouraged to add files just because the file structure is posted here. This is not meant to be perfectly up to date anyway. It is just intended to give a good idea of the general structure of the project-- where the components are, etc.
