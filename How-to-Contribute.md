@@ -1,0 +1,1 @@
+As the AccessMyResearch project grows in size and scope, so does its codebase. To keep this codebase readable and maintainable, there are a few important considerations to make when contributing to the project.
