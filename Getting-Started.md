@@ -1,3 +1,9 @@
+# Setting up a Development Environment
+[VS Code](https://code.visualstudio.com/) is definitely the best IDE to use when developing a Vue.js/JavaScript application. I highly recommend installing it as a first step. Once you've done that, there are a variety of extensions for VS Code you can explore. For this project, I highly recommend downloading the following extensions:
+* [npm by egamma](https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script) - For integration with **Node.js**
+* [Vetur by Pine Wu](https://marketplace.visualstudio.com/items?itemName=octref.vetur) - For integration with **Vue.js**
+* [Prettier - Code formatter by Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) - For code formatting **(optional)**
+> Just set up VS Code now? [Learn how to use Git with VS Code here.](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git#using-git-in-vs-code).
 # Getting Started in the CLI 
 1. Clone the code from the github repo (https://github.com/AccessMyResearch/AccessMyResearch.git)
 1. From the AccessMyResearch (root) directory, run "`npm install`"
