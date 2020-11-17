@@ -10,6 +10,7 @@ AccessMyResearch wants to increase the accessibility of research to all people
 # Contributing
 * **[Getting Started](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Getting-Started)**
 * **[How to Contribute](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
+* **[About Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
 # About the Codebase
 * **[Core Technologies & Dependencies](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies)**
 * **[Containerized Virtualization with Docker](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Containerized-virtualization-with-Docker)**
