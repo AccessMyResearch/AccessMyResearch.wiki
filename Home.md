@@ -8,6 +8,7 @@ AccessMyResearch wants to increase the accessibility of research to all people
 1. A user can organize inspiring publications into shareable, named collections
 1. A user can organize projects with other users where the group's research can be uploaded
 # Contributing
+* **[Using Git](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git)
 * **[Getting Started](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Getting-Started)**
 * **[How to Contribute](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
 * **[About Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
