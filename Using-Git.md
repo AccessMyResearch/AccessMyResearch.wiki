@@ -26,7 +26,7 @@ To start working on this project, it is important that you know how to use Git p
 > Write whatever code you would like to commit to your branch
 9. Navigate to the *Source Control* icon on the left-side and click it (Ctrl + Shift + G). It should show a list of all of the files you have changed.
 10. Write a message in the message box at the top of the *Source Control* pane indicating what your new code is supposed to accomplish.
-11.Press the plus on each file you would like to include (or none of them if you want to include them all) and then press the check at the top of the *Source Control* pane.
+11. Press the plus on each file you would like to include (or none of them if you want to include them all) and then press the check at the top of the *Source Control* pane.
 12. Repeat step 8 to upload your commit(s) to your branch
  > Now, just start from step 9 each time you'd like to commit more code.
 # What's Next?
