@@ -81,7 +81,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 ### Developer Testing Dependencies
 * __[Jest](https://jestjs.io/docs/en/getting-started.html) (26.6.3)__
   * A testing framework from facebook, designed to allow simple unit testing through "expects" statements
-  * See some [examples of Jest used in the web app](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Unit-Testing-with-Jest).
+  * See some [examples of Jest used in the web app](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest#example).
 * __[@Vue/Test-Utils](https://vue-test-utils.vuejs.org/) (1.1.1)__
   * Provides utilities for testing Vue.js components, such as mounting, shallowMounting, a wrapper, and more
   * [Learn more about testing](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Unit-Testing-with-Jest) Vue.js components and JavaScript in the web app.
