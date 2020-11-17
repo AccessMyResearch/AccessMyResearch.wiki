@@ -9,7 +9,9 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 * __[@vue/cli](https://cli.vuejs.org/guide) (4.5.8)__
   * The fundamental framework powering the majority of the AccessMyResearch project
   * Required to use Vue.js from the command-line
+> Download Vue.js CLI Globally using `npm install @vue/cli -g`
 # Web App Dependencies
+> Download all dependencies below using `npm install`
 ### Core
 * __[Vue](https://vuejs.org/v2/guide) (2.6.12)__
   * This is the framework used by the AccessMyResearch project. It is used to declaratively render data to the DOM.
@@ -108,6 +110,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 * __[NoUISlider](https://refreshless.com/nouislider) (12.1.0)__
   * This dependency is used by the BaseSlider component, although this component is currently unused in the project in favor of the Vue Slider from Vue-slider-component.
 # Server Dependencies
+> Download all dependencies below using `npm install` from the server directory
 * __[Redis](https://www.npmjs.com/package/redis) (3.0.2)__
   * Handles connected clients and may be used to implement caching in the future.
 * __[Express](https://expressjs.com/en/4x/api.html) (4.17.1)__
