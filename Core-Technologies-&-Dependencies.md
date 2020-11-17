@@ -97,6 +97,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * Allows snapshots to be serialized by Jest into the test/__snapshots__ folder
   * This is not yet used in the current implementation of the testing suite, but will hopefully be used soon.
 * __[Regenerator-Runtime](https://github.com/facebook/regenerator/tree/master/packages/regenerator-runtime) (0.13.7)__
+  * Probably not needed, but Jest documentation insists that it is needed for Jest, despite Babel sort of doing what it is meant to do.
 ### Unused Dependencies
 * __[Vue-Infinite-Scroll](https://github.com/ElemeFE/vue-infinite-scroll) (2.0.2)__
   * Currently there are no pages utilizing this dependency to scroll infinitely, although it is likely that the home page will use this in the future.
