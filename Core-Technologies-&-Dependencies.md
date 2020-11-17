@@ -46,7 +46,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * Provides a variety of animated transitions, such as the ZoomCenterTransition when clicking register on the login page
 * __[Perfect-Scrollbar](https://github.com/mdbootstrap/perfect-scrollbar) (1.5.0)__
   * If the web app is being run on Windows, Perfect-scrollbar will be used on the sidenav.
-* __[Vue-Slider-Component](https://nightcatsama.github.io/vue-slider-component) (3.x.x)__
+* __[Vue-Slider-Component](https://nightcatsama.github.io/vue-slider-component) (3.2.10)__
   * A useful slider component used for year selection in the search bar drop down.
 * __[Vue-spinner](https://www.npmjs.com/package/vue-spinner) (1.0.4)__
   * Used for loading animations, like on the AddRemoveUsers page when you scroll to the bottom
