@@ -3,7 +3,7 @@
 * [npm by egamma](https://marketplace.visualstudio.com/items?itemName=eg2.vscode-npm-script) - For integration with **Node.js**
 * [Vetur by Pine Wu](https://marketplace.visualstudio.com/items?itemName=octref.vetur) - For integration with **Vue.js**
 * [Prettier - Code formatter by Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) - For code formatting **(optional)**
-> Just set up VS Code now? [Learn how to use Git with VS Code here.](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git#using-git-in-vs-code).
+> Just set up VS Code now? [Learn how to use Git with VS Code here](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git#using-git-in-vs-code).
 # Getting Started in the CLI 
 1. Clone the code from the github repo (https://github.com/AccessMyResearch/AccessMyResearch.git)
 1. From the AccessMyResearch (root) directory, run "`npm install`"
