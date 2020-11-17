@@ -1,20 +1,20 @@
 # Getting Started in the CLI 
 1. Clone the code from the github repo (https://github.com/AccessMyResearch/AccessMyResearch.git)
-1. From the AccessMyResearch (root) directory, run "``npm install``"
-1. Run "``npm install @vue/cli -g``" to install the Vue CLI
-1. Next, run "``npm run dev``" to build and test the code
+1. From the AccessMyResearch (root) directory, run "`npm install`"
+1. Run "`npm install @vue/cli -g`" to install the Vue CLI
+1. Next, run "`npm run dev`" to build and test the code
 # Useful Commands
-1. ``npm install`` - Installs all dependencies
-1. ``npm ci`` - Removes all dependencies and installs them all cleanly
-1. ``npm run build`` - Builds the code
-1. ``npm run dev`` - Automatically builds all changes & runs the code locally/on network
-1. ``npm test`` - Runs the code test suites (with Jest)
-1. ``npm run serve`` - Serves the code (not going to be useful for a while)
-1. ``npm run lint`` - Starts the Vue linter
+1. `npm install` - Installs all dependencies
+1. `npm ci` - Removes all dependencies and installs them all cleanly
+1. `npm run build` - Builds the code
+1. `npm run dev` - Automatically builds all changes & runs the code locally/on network
+1. `npm test` - Runs the code test suites (with Jest)
+1. `npm run serve` - Serves the code (not going to be useful for a while)
+1. `npm run lint` - Starts the Vue linter
 # Getting Started with Docker
 1. You'll need to [install docker](https://docs.docker.com/get-docker)
-1. Run ``docker-compose up -d --build`` from the base directory containing the dockerfile file
-1. Check ``docker ps`` and see it running! You should be able to access at 127.0.0.1:8080
+1. Run `docker-compose up -d --build` from the base directory containing the dockerfile file
+1. Check `docker ps` and see it running! You should be able to access at 127.0.0.1:8080
 # What's Next?
 1. **[How to Contribute](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
 1. **[About Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
