@@ -10,7 +10,6 @@ This is because our web application actually uses the Vue.js framework rather th
     |-- .gitattributes
     |-- .gitignore
     |-- .graphqlconfig.yml
-    |-- .postcssrc
     |-- babel.config.js
     |-- docker-compose.yml
     |-- dockerfile
