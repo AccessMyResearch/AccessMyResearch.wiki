@@ -1,6 +1,43 @@
 # Introduction
 Just like most websites these days, our codebase is developed using a combination of three main different types of files: markup, code, and styling. In a more "vanilla" website, this would look like HTML, JavaScript, & CSS. However, in our web app, this looks more like Vue, JavaScript, & SCSS.
 This is because our web application actually uses the Vue.js framework rather than just plain HTML, and with that comes different layouts for the JavaScript files as well (split into methods, data, functions, etc.). Finally, through the use of a Sass-Loader, .SCSS files can be used instead of .CSS for their ability to use variables, nested rules, mixins, and more.
+# Where to Store Things
+* Main Code
+  * **Layouts** - `src/views/Layout/`
+  * **Web Pages** - `src/views/`
+  * **Vue.js Components** - `src/components/`
+  * **Reusable JavaScript Code** - `src/util/`
+  * **Stylesheets** - `src/assets/scss/`
+  * **Routes** - `src/routes/routes.js`
+* Static Content
+  * **Site Icon** - `public/favicon.png`
+  * **Static HTML** - `public/`
+  * **Site Images** - `public/img/`
+* Server Code
+  * **Server Code** - `server/app.js`
+  * **Docker Server Configuration** - `dockerfile-server`
+  * **Node.js Configuration** - `package.json`
+* Testing Framework
+  * **Tests** - `test/`
+  * **Mocks** - `test/__mocks__/`
+  * **Snapshots** - `__snapshots__/`
+* Project-Wide Configurations
+  * **AWS Workflow** - `.github/workflows/aws-workflow.yml`
+  * **AWS Amplify Config** - `amplify/.config/project-config.json`
+  * **Amplify CLI Config** - `amplify/cli.json`
+  * **Git Attributes** - `.gitattributes`
+  * **Git Files to Ignore** - `.gitignore`
+  * **Docker Files to Ignore** - `.dockerignore`
+  * **Docker Configuration** - `dockerfile`
+  * **Linter Configuration** - `.eslintrc.js`
+  * **GraphQL Configuration** - `.graphqlconfig.yml`
+  * **Babel Configuration** - `babel.config.js`
+  * **ElasticSearch Configuration** - `config/elastic.js`
+  * **Logstash Configuration** - `config/logstash.conf`
+  * **Redis Configuration** - `config/redis.conf`
+  * **Vue Configuration** - `vue.config.js`
+  * **Node.js Configuration** - `package.json`
+
 # File Structure
 ```
 |-- Access My Research
