@@ -2,7 +2,7 @@
 [Jest](https://jestjs.io/) is a simple [testing framework](https://vue-test-utils.vuejs.org), capable of testing not only JavaScript functions, but even whether or not certain Vue.js components are displayed as intended. These tests reside in the test folder. Here, you will find a separate file built to test each feature on its own. Additionally, you will find a folder called `__snapshots__` with a snapshot of each test that chooses to create one. Finally, there is a folder called `__mocks__` with a file called style.mock.js, which is used to prevent stylesheets from being read by Jest.
 # Creating a Test
 1. Identify what must be tested
-2. Create a file called *\*Name of File being Tested*\*.test.js in the test folder
+2. Create a file called *\<Name of File being Tested\>*.test.js in the test folder
 3. Paste in the following boilerplate code
 ```
 import *Name of Object* from *File being tested*
