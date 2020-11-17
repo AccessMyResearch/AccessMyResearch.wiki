@@ -23,7 +23,7 @@ describe ('Testing *what is being tested*, () => {
 * You can put as many tests in one description as you want.
 * You can put as many expects statements in one test as you want.
 * Any test can be *flipped*. For example: `expect(you).toBe('hello')` can be negated: `expect(you).not.toBe('hello')`
-# Example
+# Examples
 **#1 Testing Standalone Code**
 * This example code does not test any outside function. It only tests code from within the test file.
 ```
