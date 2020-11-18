@@ -13,6 +13,9 @@ As the AccessMyResearch project grows in size and scope, so does its codebase. T
 1. Comments indicating what needs to be done should begin with `TODO:`, so these comments can be easily searched for instead of getting buried and forgotten about.
    * In JavaScript: `//TODO: Replace dummy data with entries from database`
    * In HTML/Vue.js: `<!--TODO: Replace dummy data -->`
+1. In Vue.js, don't specify the location of the src folder when importing, instead use the `@` symbol. It dynamically points to the src folder of the Vue.js project.
+
+   > Example: `@/components/Settings/ManageIgnoredUsersTab.vue`
 1. When building the app, you may get a warning that says: `Building for production...WARNING: 'text-emphasis-variant()' has been deprecated as of v4.4.0. It will be removed entirely in v5.` This is okay, we will not be upgrading Bootstrap v5 any time soon. It is not even released yet.
 # What's Next?
 1. **[About Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
