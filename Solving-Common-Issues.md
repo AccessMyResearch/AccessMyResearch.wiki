@@ -6,6 +6,6 @@ This happens if the vue-cli-service dependency is not installed. It means you pr
 > To fix this, you can type the command `npm install` into the terminal to install all dependencies
 ## 2. I pulled the latest from Git and now I have some errors
 Most likely, this was caused by a dependency mismatch in Node.js. Maybe the newer version of the branch has some new dependencies, or maybe they are just different versions.
-> To fix this, **delete** `package-lock.json` & the `node_modules/` folder
+> To fix this, **delete** `package-lock.json` & the `node_modules/` folder, then run `npm install` to download all of the dependencies again.
 
 > *Alternatively*, you can type the command `npm ci` into the terminal to do a **clean install** of all the dependencies, but this might not work if there are new dependencies
