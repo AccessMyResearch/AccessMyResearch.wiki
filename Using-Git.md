@@ -4,7 +4,7 @@ To start working on this project, it is important that you know how to use Git p
 To quickly commit your code to the AccessMyResearch repository, it is much easier to use a [Git client](https://git-scm.com) than to drag each modified file into the GitHub website to upload manually.
 1. To use Git from Terminal or VS Code, you need to [download and install Git](https://git-scm.com/downloads) *([Windows](https://git-scm.com/download/win), [macOS](https://git-scm.com/download/mac), [Linux](https://git-scm.com/download/linux))*
 1. Next, you need to [add your username and email credentials to Git](https://kbroman.org/github_tutorial/pages/first_time.html).
-> Alternatively, you can use [Github Desktop](https://desktop.github.com)
+> *Alternatively*, you can use [Github Desktop](https://desktop.github.com)
 # Using Git in the Terminal
 1. **Clone this repository** into whatever folder you want on your computer. It'll only download one folder called "AccessMyResearch" with all of the files inside, so I recommend cloning directly in whatever folder contains your other project folders.
    * `git clone https://github.com/AccessMyResearch/AccessMyResearch.git`
