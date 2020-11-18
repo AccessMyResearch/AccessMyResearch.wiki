@@ -37,8 +37,9 @@ This is because our web application actually uses the Vue.js framework rather th
   * **Redis Configuration** - `config/redis.conf`
   * **Vue Configuration** - `vue.config.js`
   * **Node.js Configuration** - `package.json`
-
 # File Structure
+<details><summary><b>Show Project File Structure</b></summary>
+
 ```
 |-- Access My Research
     |-- .dockerignore
@@ -217,9 +218,13 @@ This is because our web application actually uses the Vue.js framework rather th
                 |-- projects.js
                 |-- users.js
 ```
-Don't be discouraged to add files just because the file structure is posted here. This is not meant to be perfectly up to date anyway. It is just intended to give a good idea of the general structure of the project-- where the components are, etc.
+
+</details>
+
+> Don't be discouraged to add files just because the file structure is posted here. This is not meant to be perfectly up to date anyway. It is just intended to give a good idea of the general structure of the project-- where the components are, etc.
 # What's Next?
 1. **[Core Technologies & Dependencies](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies)**
 1. **[Containerized Virtualization with Docker](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Containerized-virtualization-with-Docker)**
 1. **[Server Hosting by AWS](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Server-Hosting-by-AWS)**
 1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
+1. **[Solving Common Issues](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues)**
