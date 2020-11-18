@@ -6,6 +6,7 @@ As the AccessMyResearch project grows in size and scope, so does its codebase. T
 * Put any new files your create in logical places to keep the project tidy. Refer to this page for an [outline of the project file layout](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files).
 * Avoid creating new colors, fonts, or sizes. Check what theme colors you can use and other project styling globals at `src/assets/custom/_variables.scss`
 * Avoid adding redundant dependencies. See [what each dependency does](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies#web-app-dependencies) before you add a new one.
+* If you encounter an issue, [check to see if there is a solution](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues#solutions-to-common-issues)
 
    > Be sure to [document your the solution to your problem](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues#solutions-to-common-issues) if you think others might encounter it too.
 # Important Notes
