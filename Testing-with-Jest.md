@@ -53,3 +53,5 @@ describe('Testing Ignored Users Tab', () => {
 })
 ```
 > Check out the documentation to [learn more about mounting options in Vue.js](https://vue-test-utils.vuejs.org/api/options.html)
+# What's Next?
+1. **[Solving Common Issues](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues)**
