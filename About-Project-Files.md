@@ -38,190 +38,204 @@ This is because our web application actually uses the Vue.js framework rather th
   * **Vue Configuration** - `vue.config.js`
   * **Node.js Configuration** - `package.json`
 # File Structure
-<details><summary><b>Show Project File Structure</b></summary>
+Below you will find the file structure of the project. Take note of how Vue.js components and pages are organized.
+> <details><summary><b>Show Project File Structure</b></summary>
+>
+> ```
+> |-- AccessMyResearch
+> |-- .dockerignore
+>     |-- .editorconfig
+>     |-- .eslintrc.js
+>     |-- .gitattributes
+>     |-- .gitignore
+>     |-- .graphqlconfig.yml
+>     |-- babel.config.js
+>     |-- docker-compose.yml
+>     |-- dockerfile
+>     |-- package.json
+>     |-- README.md
+>     |-- vue.config
+>     |-- config
+>     |   |-- elastic.js
+>     |   |-- logstash.conf
+>     |   |-- redis.conf
+>     |-- public
+>     |   |-- favicon.png
+>     |   |-- index.html
+>     |   |-- img
+>     |   |   |-- brand
+>     |   |   |   |-- orange.png
+>     |   |   |   |-- white.png
+>     |   |   |-- SSO
+>     |   |   |   |-- google.svg
+>     |   |   |   |-- linkedin.svg
+>     |   |   |-- theme
+>     |   |   |   |-- **Placeholder images**
+>     |-- server
+>     |   |-- app.js
+>     |   |-- dockerfile-server
+>     |   |-- package.json
+>     |-- src
+>         |-- App.vue
+>         |-- aws-exports.js
+>         |-- config.js
+>         |-- main.js
+>         |-- polyfills.js
+>         |-- store.js
+>         |-- assets
+>         |   |-- scss
+>         |   |   |-- argon.scss
+>         |   |   |-- core
+>         |   |   |   |-- **Scss assets**
+>         |   |   |-- custom
+>         |   |   |   |-- **Scss assets**
+>         |-- components
+>         |   |-- Badge.vue
+>         |   |-- BaseAlert.vue
+>         |   |-- BaseButton.vue
+>         |   |-- BaseDropdown.vue
+>         |   |-- BaseHeader.vue
+>         |   |-- BasePagination.vue
+>         |   |-- BaseProgress.vue
+>         |   |-- BaseSlider.vue
+>         |   |-- BaseTable.vue
+>         |   |-- ButtonCheckbox.vue
+>         |   |-- ButtonRadioGroup.vue
+>         |   |-- CloseButton.vue
+>         |   |-- index.js
+>         |   |-- LoadingPanel.vue
+>         |   |-- Modal.vue
+>         |   |-- NavbarToggleButton.vue
+>         |   |-- Breadcrumb
+>         |   |   |-- Breadcrumb.vue
+>         |   |   |-- BreadcrumbItem.vue
+>         |   |   |-- RouteBreadcrumb.vue
+>         |   |-- Cards
+>         |   |   |-- Card.vue
+>         |   |   |-- StatsCard.vue
+>         |   |-- Charts
+>         |   |   |-- BarChart.js
+>         |   |   |-- config.js
+>         |   |   |-- globalOptionsMixin.js
+>         |   |   |-- LineChart.js
+>         |   |   |-- optionHelpers.js
+>         |   |   |-- roundedCornersExtension.js
+>         |   |-- Collapse
+>         |   |   |-- Collapse.vue
+>         |   |   |-- CollapseItem.vue
+>         |   |-- Inputs
+>         |   |   |-- BaseCheckbox.vue
+>         |   |   |-- BaseInput.vue
+>         |   |   |-- BaseRadio.vue
+>         |   |-- Interests
+>         |   |   |-- InterestCategory.vue
+>         |   |   |-- InterestTopics.vue
+>         |   |-- Navbar
+>         |   |   |-- BaseNav.vue
+>         |   |   |-- NavbarToggleButton.vue
+>         |   |-- NotificationPlugin
+>         |   |   |-- index.js
+>         |   |   |-- Notification.vue
+>         |   |   |-- Notifications.vue
+>         |   |-- Settings
+>         |   |   |-- ManageIgnoredUsersTab.vue
+>         |   |-- SidebarPlugin
+>         |   |   |-- index.js
+>         |   |   |-- SideBar.vue
+>         |   |   |-- SidebarItem.vue
+>         |   |-- Tabs
+>         |   |   |-- Tab.vue
+>         |   |   |-- Tabs.vue
+>         |-- directives
+>         |   |-- click-outside.js
+>         |-- graphql
+>         |   |-- mutations.js
+>         |   |-- queries.js
+>         |   |-- schema.json
+>         |   |-- subscriptions.js
+>         |-- plugins
+>         |   |-- dashboard-plugin.js
+>         |   |-- globalComponents.js
+>         |   |-- globalDirectives.js
+>         |-- routes
+>         |   |-- router.js
+>         |   |-- routes.js
+>         |-- util
+>         |   |-- throttle.js
+>         |   |-- upload.js
+>         |-- views
+>             |-- About.vue
+>             |-- Activity.vue
+>             |-- Ask.vue
+>             |-- Collections.vue
+>             |-- Contact.vue
+>             |-- Donate.vue
+>             |-- Help.vue
+>             |-- Home.vue
+>             |-- Messages.vue
+>             |-- NotFoundPage.vue
+>             |-- Notifications.vue
+>             |-- Projects.vue
+>             |-- Requests.vue
+>             |-- SearchHistory.vue
+>             |-- SearchResults.vue
+>             |-- Settings.vue
+>             |-- Updates.vue
+>             |-- Upload.vue
+>             |-- Dashboard
+>             |   |-- PageVisitsTable.vue
+>             |   |-- SocialTrafficTable.vue
+>             |-- Layout
+>             |   |-- Content.vue
+>             |   |-- ContentFooter.vue
+>             |   |-- DashboardLayout.vue
+>             |   |-- DashboardNavbar.vue
+>             |   |-- PopupCard.vue
+>             |-- Pages
+>             |   |-- AddRemoveUsers.vue
+>             |   |-- AuthLayout.vue
+>             |   |-- CodeVerification.vue
+>             |   |-- ForgotPassword.vue
+>             |   |-- Interests.vue
+>             |   |-- Login.vue
+>             |   |-- Register.vue
+>             |   |-- SuggestedPeople.vue
+>             |   |-- UserProfile.vue
+>             |   |-- UserProfile
+>             |   |   |-- EditProfileForm.vue
+>             |   |   |-- UserActionsDropdown.vue
+>             |   |   |-- UserCard.vue
+>             |-- SettingsTabs
+>             |   |-- Account.vue
+>             |   |-- Display.vue
+>             |   |-- Localization.vue
+>             |   |-- Payment.vue
+>             |   |-- Privacy.vue
+>             |   |-- Security.vue
+>             |-- Tables
+>                 |-- articles.js
+>                 |-- collections.js
+>                 |-- LightTable.vue
+>                 |-- projects.js
+>                 |-- users.js
+> ```
+> </details>
 
-```
-|-- Access My Research
-    |-- .dockerignore
-    |-- .editorconfig
-    |-- .eslintrc.js
-    |-- .gitattributes
-    |-- .gitignore
-    |-- .graphqlconfig.yml
-    |-- babel.config.js
-    |-- docker-compose.yml
-    |-- dockerfile
-    |-- package.json
-    |-- README.md
-    |-- vue.config
-    |-- config
-    |   |-- elastic.js
-    |   |-- logstash.conf
-    |   |-- redis.conf
-    |-- public
-    |   |-- favicon.png
-    |   |-- index.html
-    |   |-- img
-    |   |   |-- brand
-    |   |   |   |-- orange.png
-    |   |   |   |-- white.png
-    |   |   |-- SSO
-    |   |   |   |-- google.svg
-    |   |   |   |-- linkedin.svg
-    |   |   |-- theme
-    |   |   |   |-- **Placeholder images**
-    |-- server
-    |   |-- app.js
-    |   |-- dockerfile-server
-    |   |-- package.json
-    |-- src
-        |-- App.vue
-        |-- aws-exports.js
-        |-- config.js
-        |-- main.js
-        |-- polyfills.js
-        |-- store.js
-        |-- assets
-        |   |-- scss
-        |   |   |-- argon.scss
-        |   |   |-- core
-        |   |   |   |-- **Scss assets**
-        |   |   |-- custom
-        |   |   |   |-- **Scss assets**
-        |-- components
-        |   |-- Badge.vue
-        |   |-- BaseAlert.vue
-        |   |-- BaseButton.vue
-        |   |-- BaseDropdown.vue
-        |   |-- BaseHeader.vue
-        |   |-- BasePagination.vue
-        |   |-- BaseProgress.vue
-        |   |-- BaseSlider.vue
-        |   |-- BaseTable.vue
-        |   |-- ButtonCheckbox.vue
-        |   |-- ButtonRadioGroup.vue
-        |   |-- CloseButton.vue
-        |   |-- index.js
-        |   |-- LoadingPanel.vue
-        |   |-- Modal.vue
-        |   |-- NavbarToggleButton.vue
-        |   |-- Breadcrumb
-        |   |   |-- Breadcrumb.vue
-        |   |   |-- BreadcrumbItem.vue
-        |   |   |-- RouteBreadcrumb.vue
-        |   |-- Cards
-        |   |   |-- Card.vue
-        |   |   |-- StatsCard.vue
-        |   |-- Charts
-        |   |   |-- BarChart.js
-        |   |   |-- config.js
-        |   |   |-- globalOptionsMixin.js
-        |   |   |-- LineChart.js
-        |   |   |-- optionHelpers.js
-        |   |   |-- roundedCornersExtension.js
-        |   |-- Collapse
-        |   |   |-- Collapse.vue
-        |   |   |-- CollapseItem.vue
-        |   |-- Inputs
-        |   |   |-- BaseCheckbox.vue
-        |   |   |-- BaseInput.vue
-        |   |   |-- BaseRadio.vue
-        |   |-- Interests
-        |   |   |-- InterestCategory.vue
-        |   |   |-- InterestTopics.vue
-        |   |-- Navbar
-        |   |   |-- BaseNav.vue
-        |   |   |-- NavbarToggleButton.vue
-        |   |-- NotificationPlugin
-        |   |   |-- index.js
-        |   |   |-- Notification.vue
-        |   |   |-- Notifications.vue
-        |   |-- Settings
-        |   |   |-- ManageIgnoredUsersTab.vue
-        |   |-- SidebarPlugin
-        |   |   |-- index.js
-        |   |   |-- SideBar.vue
-        |   |   |-- SidebarItem.vue
-        |   |-- Tabs
-        |   |   |-- Tab.vue
-        |   |   |-- Tabs.vue
-        |-- directives
-        |   |-- click-outside.js
-        |-- graphql
-        |   |-- mutations.js
-        |   |-- queries.js
-        |   |-- schema.json
-        |   |-- subscriptions.js
-        |-- plugins
-        |   |-- dashboard-plugin.js
-        |   |-- globalComponents.js
-        |   |-- globalDirectives.js
-        |-- routes
-        |   |-- router.js
-        |   |-- routes.js
-        |-- util
-        |   |-- throttle.js
-        |   |-- upload.js
-        |-- views
-            |-- About.vue
-            |-- Activity.vue
-            |-- Ask.vue
-            |-- Collections.vue
-            |-- Contact.vue
-            |-- Donate.vue
-            |-- Help.vue
-            |-- Home.vue
-            |-- Messages.vue
-            |-- NotFoundPage.vue
-            |-- Notifications.vue
-            |-- Projects.vue
-            |-- Requests.vue
-            |-- SearchHistory.vue
-            |-- SearchResults.vue
-            |-- Settings.vue
-            |-- Updates.vue
-            |-- Upload.vue
-            |-- Dashboard
-            |   |-- PageVisitsTable.vue
-            |   |-- SocialTrafficTable.vue
-            |-- Layout
-            |   |-- Content.vue
-            |   |-- ContentFooter.vue
-            |   |-- DashboardLayout.vue
-            |   |-- DashboardNavbar.vue
-            |   |-- PopupCard.vue
-            |-- Pages
-            |   |-- AddRemoveUsers.vue
-            |   |-- AuthLayout.vue
-            |   |-- CodeVerification.vue
-            |   |-- ForgotPassword.vue
-            |   |-- Interests.vue
-            |   |-- Login.vue
-            |   |-- Register.vue
-            |   |-- SuggestedPeople.vue
-            |   |-- UserProfile.vue
-            |   |-- UserProfile
-            |   |   |-- EditProfileForm.vue
-            |   |   |-- UserActionsDropdown.vue
-            |   |   |-- UserCard.vue
-            |-- SettingsTabs
-            |   |-- Account.vue
-            |   |-- Display.vue
-            |   |-- Localization.vue
-            |   |-- Payment.vue
-            |   |-- Privacy.vue
-            |   |-- Security.vue
-            |-- Tables
-                |-- articles.js
-                |-- collections.js
-                |-- LightTable.vue
-                |-- projects.js
-                |-- users.js
-```
+Don't be discouraged to add files just because the file structure is posted here. This is not meant to be perfectly up to date anyway. It is just intended to give a good idea of the general structure of the project.
+# Original Project Template
+When this project first began, it was built on an existing Bootstrap+Vue.js template called [BootstrapVue Argon Dashboard](https://www.creative-tim.com/product/bootstrap-vue-argon-dashboard) by [Creative Tim](https://www.creative-tim.com). This was very convenient, because it's a very well organized codebase with a handful of useful components and utilities that we would need as development went on. Notably, it offers **pollyfilling** (allows the website to be run on many older, unsupported browsers, like Internet Explorer), **Animated Transitions**, and hundreds of lines of **boilerplate code** that would otherwise have had to be written.
+
+> <details><summary><b>Show Additional Template Information</b></summary>
+> <br>
+>
+> BootstrapVue Argon Dashboard is built with over 100 individual components, giving you the freedom of choosing and combining. All components can take > variations in color, that you can easily modify using SASS files.
+> You will save a lot of time going from prototyping to full-functional code, because all elements are implemented. This Dashboard is coming with pre-> built examples, so the development process is seamless, switching from our pages to the real website is very easy to be done.
+> Every element has multiple states for colors, styles, hover, focus, that you can easily access and use.
+> - Copyright 2020 Creative Tim (https://www.creative-tim.com/?ref=bvad-github-readme)
+> - Licensed under MIT (https://github.com/creativetimofficial/vue-argon-dashboard/blob/master/LICENSE.md)
 
 </details>
 
-> Don't be discouraged to add files just because the file structure is posted here. This is not meant to be perfectly up to date anyway. It is just intended to give a good idea of the general structure of the project-- where the components are, etc.
 # What's Next?
 1. **[Core Technologies & Dependencies](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies)**
 1. **[Containerized Virtualization with Docker](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Containerized-virtualization-with-Docker)**
