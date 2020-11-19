@@ -6,9 +6,10 @@
 > Just set up VS Code now? [Learn how to use Git with VS Code here](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git#using-git-in-vs-code)
 # Getting Started in the CLI 
 1. Clone the code from the github repo (https://github.com/AccessMyResearch/AccessMyResearch.git) Find out [how to clone the repo here](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git).
-1. From the AccessMyResearch (root) directory, run "`npm install`"
-1. Run "`npm install @vue/cli -g`" to install the Vue CLI
-1. Next, run "`npm run dev`" to build and test the code
+1. From the AccessMyResearch (root) directory, run `npm install`
+1. Run `npm install @vue/cli -g` to install the Vue CLI
+1. Finally, run `npm run dev` to build and test the code
+> Once The dependencies are installed, you just need to run `npm run dev` when you want to build and test the code
 # Useful Commands
 1. `npm install` - Installs all dependencies
 1. `npm ci` - Removes all dependencies and installs them all cleanly
