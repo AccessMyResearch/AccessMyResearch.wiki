@@ -31,7 +31,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * This is the core dependency required for AWS integration.
 * __[AWS-Amplify](https://aws.amazon.com/amplify) (0.0.11)__
   * AWS Amplify is integral to the implementation of users, logging in, logging out, & user data.
-* __[AWS-Amplify-Vue](https://docs.amplify.aws/ui-legacy/q/framework/vue)__
+* __[AWS-Amplify-Vue](https://docs.amplify.aws/ui-legacy/q/framework/vue) (2.1.3)__
   * A UI toolkit that encapsulates the AWS-Amplify workflows into Vue.js components
 > This dependency has been **deprecated** and it should eventually be replaced by [@aws-amplify/ui-vue](https://docs.amplify.aws/ui/q/framework/vue).
 * __[Amazon-Cognito-Auth-JS](https://github.com/amazon-archives/amazon-cognito-auth-js) (1.3.3)__
