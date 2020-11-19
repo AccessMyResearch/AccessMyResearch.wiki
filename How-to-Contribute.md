@@ -5,10 +5,12 @@ As the AccessMyResearch project grows in size and scope, so does its codebase. T
 * Follow common coding conventions when writing Vue.js and JavaScript files. You can find the official [Vue.js style guide here](https://vuejs.org/v2/style-guide).
 * Put any new files your create in logical places to keep the project tidy. Refer to this page for [the project file layout](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files).
 * Avoid creating new colors, fonts, or sizes. Check what theme colors you can use and other project styling globals at `src/assets/custom/_variables.scss`
+* Looking to implement a new component? First, check the `src/components/` folder. It is always best to use the components that have already been properly implemented.
+  > Still need a new component? Check out [BootstrapVue Components](https://bootstrap-vue.org/docs/components) or [Element Components](https://element.eleme.io/#/en-US/component/layout).
 * Avoid adding redundant dependencies. See [what each dependency does](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies#web-app-dependencies) before you add a new one.
 * If you encounter an issue, [check to see if there is a solution](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues#solutions-to-common-issues)
 
-   > Be sure to [document the solution to your problem](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues#solutions-to-common-issues) if you think others might encounter it too.
+  > Be sure to [document the solution to your problem](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues#solutions-to-common-issues) if you think others might encounter it too.
 # Important Notes
 1. Comments indicating what needs to be done should begin with `TODO:`, so these comments can be easily searched for instead of getting buried and forgotten about.
    * In JavaScript: `//TODO: Replace dummy data with entries from database`
