@@ -223,7 +223,9 @@ Below you will find the file structure of the project. Take note of how Vue.js c
 
 Don't be discouraged to add files just because the file structure is posted here. This is not meant to be perfectly up to date anyway. It is just intended to give a good idea of the general structure of the project.
 # Original Project Template
-When this project first began, it was built on an existing Bootstrap+Vue.js template called [BootstrapVue Argon Dashboard](https://www.creative-tim.com/product/bootstrap-vue-argon-dashboard) by [Creative Tim](https://www.creative-tim.com). This was very convenient, because it's a very well organized codebase with a handful of useful components and utilities that we would need as development went on. Notably, it offers **pollyfilling** (allows the website to be run on many older, unsupported browsers, like Internet Explorer), **Animated Transitions**, and hundreds of lines of **boilerplate code** that would otherwise have had to be written.
+> If a component or core feature of the template is not working as intended, it may have been broken by accident. [View or download the original template code on GitHub](https://github.com/creativetimofficial/bootstrap-vue-argon-dashboard) to see how things are supposed to work.
+
+When this project first began, it was built on an existing Bootstrap+Vue.js template called [BootstrapVue Argon Dashboard](https://www.creative-tim.com/product/bootstrap-vue-argon-dashboard) by [Creative Tim](https://www.creative-tim.com). This was very convenient, because it's a very well organized codebase with a handful of useful components and utilities that we would need as development went on. Notably, it offers **pollyfilling** (allows the website to be run on many older, unsupported browsers, like Internet Explorer), **Animated Transitions**, and hundreds of lines of **boilerplate code**, saving the team dozens of hours of development.
 
 > <details><summary><b>Show Additional Template Information</b></summary>
 > <br>
