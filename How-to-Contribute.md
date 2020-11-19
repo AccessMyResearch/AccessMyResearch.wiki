@@ -20,7 +20,7 @@ As the AccessMyResearch project grows in size and scope, so does its codebase. T
    > Example: `@/components/Settings/ManageIgnoredUsersTab.vue`
 1. When building the app, you may get a warning that says: `Building for production...WARNING: 'text-emphasis-variant()' has been deprecated as of v4.4.0. It will be removed entirely in v5.` This is okay, we will not be upgrading Bootstrap v5 any time soon. It is not even released yet.
 # What's Next?
-1. **[About Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
+1. **[Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Project-Files)**
 1. **[Core Technologies & Dependencies](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies)**
 1. **[Containerized Virtualization with Docker](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Containerized-virtualization-with-Docker)**
 1. **[Server Hosting by AWS](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Server-Hosting-by-AWS)**
