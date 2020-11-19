@@ -37,15 +37,15 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 * __[Firebase](https://firebase.google.com/docs/firestore) (7.24.0)__
   * Firestore from Google Firebase is a database solution currently used as the backend for the messaging system.
 ### Front-End
-* __[Bootstrap](https://getbootstrap.com/docs/4.5) (4.5.3)__
-  * Most of our components are built from bootstrap components, including b-button, b-list, b-navbar, and many more.
-  * It's also used in conjunction with Bootstrap-Vue for many of the components on the web app for things like v-b toggle & v-b modal.
 * __[Bootstrap-Vue](https://bootstrap-vue.org/docs) (2.19.0)__
-  * Used for some components on the app, such as v-b toggle & v-b modal
+  * The majority of the components in the project are built using stock Bootstrap [components from BootstrapVue](https://bootstrap-vue.org/docs/components).
+  * Additionally, used for some specialized BootstrapVue directives, such as [v-b toggle](https://bootstrap-vue.org/docs/directives/toggle) & [v-b modal](https://bootstrap-vue.org/docs/components/modal#using-v-b-modal-directive)
+* __[Bootstrap](https://getbootstrap.com/docs/4.5) (4.5.3)__
+  * Just used as a dependency for BootstrapVue, make sure to use [BootstrapVue components](https://bootstrap-vue.org/docs/components) instead.
 * __[Element-UI](https://element.eleme.io/#/en-US/component) (2.14.1)__
-  * A themed framework with a variety of components, such as el-table, el-loading-spinner, and more
+  * A themed framework with a variety of components, such as [el-table](https://element.eleme.io/#/en-US/component/table), [el-loading-spinner](https://element.eleme.io/#/en-US/component/loading), and more
 * __[Vue2-transitions](https://github.com/BinarCode/vue2-transitions) (0.2.3)__
-  * Provides a variety of animated transitions, such as the ZoomCenterTransition when clicking register on the login page
+  * Provides a [variety of animated transitions](https://binarcode.github.io/vue2-transitions), such as the ZoomCenterTransition when clicking register on the login page.
 * __[Perfect-Scrollbar](https://github.com/mdbootstrap/perfect-scrollbar) (1.5.0)__
   * If the web app is being run on Windows, Perfect-scrollbar will be used on the sidenav.
 * __[Vue-Slider-Component](https://nightcatsama.github.io/vue-slider-component) (3.2.10)__
