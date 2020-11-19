@@ -16,7 +16,7 @@ describe ('Testing *what is being tested*, () => {
 })
 ```
 4. Replace the words between the asterisks with the appropriate information
-> By using more advanced techniques, such as (mounting)[https://vue-test-utils.vuejs.org/api/options.html], you can test the methods in a [Vue.js component](https://vuejs.org/v2/guide/components.html) (See [Example #2](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest/#example))
+> By using more advanced techniques, such as [mounting](https://vue-test-utils.vuejs.org/api/options.html), you can test the methods in a [Vue.js component](https://vuejs.org/v2/guide/components.html) (See [Example #2](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest/#example))
 # Notes
 * A test file must include at least one test.
 * You can describe as many types of tests as you want in one file.
