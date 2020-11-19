@@ -11,7 +11,7 @@ AccessMyResearch aims to increase the accessibility of research to all people
 * **[Using Git](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git)**
 * **[Getting Started](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Getting-Started)**
 * **[How to Contribute](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
-* **[Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files)**
+* **[Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Project-Files)**
 * **[Solving Common Issues](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues)**
 # About the Codebase
 * **[Core Technologies & Dependencies](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Core-Technologies-&-Dependencies)**
