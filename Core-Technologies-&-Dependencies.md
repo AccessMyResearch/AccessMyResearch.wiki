@@ -28,8 +28,11 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 ### Back-End
 * __[AWS-SDK](https://aws.amazon.com/sdk-for-node-js) (2.793.0)__
   * This is the core dependency required for AWS integration.
-* __[Amplify](https://aws.amazon.com/amplify) (0.0.11)__
+* __[AWS-Amplify](https://aws.amazon.com/amplify) (0.0.11)__
   * AWS Amplify is integral to the implementation of users, logging in, logging out, & user data.
+* __[AWS-Amplify-Vue](https://docs.amplify.aws/ui-legacy/q/framework/vue)__
+  * A UI toolkit that encapsulates the AWS-Amplify workflows into Vue.js components
+> This dependency has been deprecated and it should eventually be replaced by [@aws-amplify/ui-vue](https://docs.amplify.aws/ui/q/framework/vue).
 * __[Amazon-Cognito-Auth-JS](https://github.com/amazon-archives/amazon-cognito-auth-js) (1.3.3)__
   * Handles user sign-ins and sign-outs on the web app
 * __[Amazon-Cognito-Identity-JS](https://github.com/aws-amplify/amplify-js/tree/master/packages/amazon-cognito-identity-js) (4.5.4)__
@@ -77,7 +80,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * Allows SASS or SCSS to be loaded in addition to ordinary CSS files.
 * __[Node-Sass](https://github.com/sass/node-sass) (4.14.1)__
   * Allows SASS or SCSS to be loaded in addition to ordinary CSS files.
-  * This dependency has been deprecated and it should eventually be replaced by [Dart Sass](https://sass-lang.com/dart-sass).
+> This dependency has been deprecated and it should eventually be replaced by [Dart Sass](https://sass-lang.com/dart-sass).
 * __[@Vue/Eslint-Config-Prettier](https://eslint.vuejs.org/user-guide/#faq) (4.0.1)__
   * Adds integration with the prettier linting plugin
 ### Developer Testing Dependencies
