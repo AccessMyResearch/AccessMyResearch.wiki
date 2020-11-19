@@ -19,12 +19,12 @@
 1. `npm run serve` - Serves the code (not going to be useful for a while)
 1. `npm run lint` - Starts the Vue linter
 # Getting Started with Docker
-1. You'll need [to install docker](https://docs.docker.com/get-docker/)
-2. Run ``docker build .`` from the base directory containing the docker file
+1. You'll need [to install docker](https://docs.docker.com/get-docker/) ([Windows](https://docs.docker.com/docker-for-windows/install), [macOS](https://docs.docker.com/docker-for-mac/install), [Linux](https://docs.docker.com/engine/install))
+1. Run `docker-compose up -d --build` from the base directory containing the dockerfile file
 
-   > If the build is successful, you will see an image name as the final console output
-3. Run ``docker run -it -d -p 8080:8080 --rm --name AMR <the first 3 characters of the image name>``
-4. Check ``docker ps`` and see it running! You should be able to access at 127.0.0.1:8080
+   > Now, you should be able to access the web app at `127.0.0.1:8080`.
+
+   > Check `docker ps` to see it running! 
 # What's Next?
 1. **[How to Contribute](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
 1. **[Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Project-Files)**
