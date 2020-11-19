@@ -33,6 +33,10 @@ To quickly commit your code to the AccessMyResearch repository, it is much easie
 10. Press the plus on each file you would like to include (or none of them if you want to include them all) and then press the check at the top of the *Source Control* pane, to **commit to your branch**.
 11. Finally, **push your commit(s)** to your branch by pressing the *upload* button in the bottom left of VS Code next to the name of your branch.
  > Now, just start from step 8 each time you'd like to commit more code.
+# Notes
+Git will automatically log the changes you make to each file, except for the ones it is set to ignore.
+This means that Git will not report changes to files in the `node_modules/` folder or files used by the development environment.
+> Git will ignore changes in files specified in the [.gitignore configuration file](https://git-scm.com/docs/gitignore).
 # What's Next?
 1. **[Getting Started](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Getting-Started)**
 1. **[How to Contribute](https://github.com/AccessMyResearch/AccessMyResearch/wiki/How-to-Contribute)**
