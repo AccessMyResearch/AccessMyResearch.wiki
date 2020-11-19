@@ -8,9 +8,9 @@ Contributing | Codebase
 **[Project Files](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Project-Files)** | **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
 **[Solving Common Issues](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Solving-Common-Issues)** | **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
 # AccessMyResearch Goals
-AccessMyResearch aims to increase the accessibility of research to all people
-1. It is free for anyone to create an account and start finding publications.
-1. Users can gain access to publications and research from academics from all over the world.
-1. Users can ask questions and discuss projects with experts from top universities
-1. A user can organize inspiring publications into shareable, named collections
-1. A user can organize projects with other users where the group's research can be uploaded
+AccessMyResearch aims to increase the accessibility of research to all people by allowing users to:
+1. Create an account and access publications for free
+1. Gain access to publications and research from academics from all over the world
+1. Ask questions & discuss with experts from top universities
+1. Organize inspiring publications into shareable, named collections
+1. Develop projects with other users where the group's research can be uploaded
