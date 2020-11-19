@@ -25,7 +25,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * It is used to query information like the title and author(s) of an article from crossref.org
 * __[ElasticSearch](https://github.com/elastic/elasticsearch-js-legacy) (16.7.1)__
   * ElasticSearch is used to process search results
-> This client will be **deprecated** soon and should eventually be replaced by [@elastic/elasticsearch](https://github.com/elastic/elasticsearch-js)
+> This dependency will be **deprecated** soon and should eventually be replaced by [@elastic/elasticsearch](https://github.com/elastic/elasticsearch-js)
 ### Back-End
 * __[AWS-SDK](https://aws.amazon.com/sdk-for-node-js) (2.793.0)__
   * This is the core dependency required for AWS integration.
