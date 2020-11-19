@@ -34,7 +34,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * [Amazon Cognito](https://aws.amazon.com/cognito) handles creating an account, signing in and signing out as well as authenticating, viewing, deleting, and updating accounts
 * __[AWS-Amplify-Vue](https://docs.amplify.aws/ui-legacy/q/framework/vue) (2.1.3)__
   * A UI toolkit that encapsulates the AWS-Amplify workflows into Vue.js components
-> This dependency has been **deprecated** and it should eventually be replaced by [@aws-amplify/ui-vue](https://docs.amplify.aws/ui/q/framework/vue).
+> This dependency has been **deprecated** and should eventually be replaced by [@aws-amplify/ui-vue](https://docs.amplify.aws/ui/q/framework/vue).
 * __[Firebase](https://firebase.google.com/docs/firestore) (7.24.0)__
   * Firestore from Google Firebase is a database solution currently used as the backend for the messaging system.
 ### Front-End
@@ -78,7 +78,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * Allows SASS or SCSS to be loaded in addition to ordinary CSS files.
 * __[Node-Sass](https://github.com/sass/node-sass) (4.14.1)__
   * Allows SASS or SCSS to be loaded in addition to ordinary CSS files.
-> This dependency has been **deprecated** and it should eventually be replaced by [Dart Sass](https://sass-lang.com/dart-sass).
+> This dependency has been **deprecated** and should eventually be replaced by [Dart Sass](https://sass-lang.com/dart-sass).
 * __[@Vue/Eslint-Config-Prettier](https://eslint.vuejs.org/user-guide/#faq) (4.0.1)__
   * Adds integration with the prettier linting plugin
 ### Developer Testing Dependencies
