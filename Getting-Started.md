@@ -5,7 +5,9 @@
 * [Prettier - Code formatter by Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) - For code formatting **(optional)**
 > Just set up VS Code now? [Learn how to use Git with VS Code here](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git#using-git-in-vs-code)
 # Getting Started in the CLI 
-1. Clone the code from the github repo (https://github.com/AccessMyResearch/AccessMyResearch.git) Find out [how to clone the repo here](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git).
+1. Clone the code from the github repo: `https://github.com/AccessMyResearch/AccessMyResearch.git`
+
+   > Find out [how to clone the repo here](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git).
 1. From the AccessMyResearch (root) directory, run `npm install`
 1. Run `npm install @vue/cli -g` to install the Vue CLI
 1. Finally, run `npm run dev` to build and test the code
