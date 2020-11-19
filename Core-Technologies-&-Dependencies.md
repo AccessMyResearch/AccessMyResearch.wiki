@@ -15,6 +15,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
 ### Core
 * __[Vue](https://vuejs.org/v2/guide) (2.6.12)__
   * This is the framework used by the AccessMyResearch project. It is used to declaratively render data to the DOM.
+> Eventually, the project should transition to [Vue 3](https://v3.vuejs.org)
 * __[Vue-Router](https://github.com/NodeRedis/node-redis) (3.4.9)__
   * This is the official router for Vue.js. Allows the use of router-link to=\**page to go to*\* with page transitions and other features.
 * __[Vuex](https://vuex.vuejs.org/) (3.5.1)__
@@ -24,7 +25,7 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * It is used to query information like the title and author(s) of an article from crossref.org
 * __[ElasticSearch](https://github.com/elastic/elasticsearch-js-legacy) (16.7.1)__
   * ElasticSearch is used to process search results
-  * This client will be deprecated soon and should eventually be replaced by [@elastic/elasticsearch](https://github.com/elastic/elasticsearch-js)
+> This client will be deprecated soon and should eventually be replaced by [@elastic/elasticsearch](https://github.com/elastic/elasticsearch-js)
 ### Back-End
 * __[AWS-SDK](https://aws.amazon.com/sdk-for-node-js) (2.793.0)__
   * This is the core dependency required for AWS integration.
