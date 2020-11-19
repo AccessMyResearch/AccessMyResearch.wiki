@@ -31,13 +31,10 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * This is the core dependency required for AWS integration.
 * __[AWS-Amplify](https://aws.amazon.com/amplify) (0.0.11)__
   * AWS Amplify is integral to the implementation of users, logging in, logging out, & user data.
+  * [Amazon Cognito](https://aws.amazon.com/cognito) handles creating an account, signing in and signing out as well as authenticating, viewing, deleting, and updating accounts
 * __[AWS-Amplify-Vue](https://docs.amplify.aws/ui-legacy/q/framework/vue) (2.1.3)__
   * A UI toolkit that encapsulates the AWS-Amplify workflows into Vue.js components
 > This dependency has been **deprecated** and it should eventually be replaced by [@aws-amplify/ui-vue](https://docs.amplify.aws/ui/q/framework/vue).
-* __[Amazon-Cognito-Auth-JS](https://github.com/amazon-archives/amazon-cognito-auth-js) (1.3.3)__
-  * Handles user sign-ins and sign-outs on the web app
-* __[Amazon-Cognito-Identity-JS](https://github.com/aws-amplify/amplify-js/tree/master/packages/amazon-cognito-identity-js) (4.5.4)__
-  * Handles signing up, authenticating, viewing, deleting, and updating accounts
 * __[Firebase](https://firebase.google.com/docs/firestore) (7.24.0)__
   * Firestore from Google Firebase is a database solution currently used as the backend for the messaging system.
 ### Front-End
