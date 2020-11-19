@@ -3,7 +3,7 @@ As the AccessMyResearch project grows in size and scope, so does its codebase. T
 # Contributing Effectively
 * Refer to this wiki for everything you need to know about [using Git properly](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Using-Git). 
 * Follow common coding conventions when writing Vue.js and JavaScript files. You can find the official [Vue.js style guide here](https://vuejs.org/v2/style-guide).
-* Put any new files you create in logical places to keep the project tidy. Refer to this page for [the project file layout](https://github.com/AccessMyResearch/AccessMyResearch/wiki/About-Project-Files).
+* Put any new files you create in logical places to keep the project tidy. Refer to this page for [the project file layout](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Project-Files).
 * Avoid creating new colors, fonts, or sizes. Check what theme colors you can use and other project styling globals at `src/assets/custom/_variables.scss`
 * Looking to implement a new component? First, check the `src/components/` folder. It is always best to use the components that have already been properly implemented.
   > Still need a new component? Check out [BootstrapVue Components](https://bootstrap-vue.org/docs/components) or [Element Components](https://element.eleme.io/#/en-US/component/layout).
