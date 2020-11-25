@@ -12,6 +12,7 @@ This is the core dependency for the rest of the AWS dependencies. It is not used
 # Cognito
 Cognito is used to easily allow users to create accounts and sign-in directly within in application.
 > See the documentation with the [Amazon Cognito Developer Guide](https://aws.amazon.com/cognito/getting-started)
+# Certificate Manager
 # What's Next?
 1. **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
 1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
