@@ -13,6 +13,7 @@ This is the core dependency for the rest of the AWS dependencies. It is not used
 Cognito is used to easily allow users to create accounts and sign-in directly within in application.
 > See the documentation with the [Amazon Cognito Developer Guide](https://aws.amazon.com/cognito/getting-started)
 # Certificate Manager
+[Certificate Manager](https://aws.amazon.com/certificate-manager/?nc=sn&loc=1) is a service that lets you easily provision, manage, and deploy public and private Secure Sockets Layer/Transport Layer Security (SSL/TLS) certificates for use with AWS services and your internal connected resources. SSL/TLS certificates are used to secure network communications and establish the identity of websites over the Internet as well as resources on private networks. AWS Certificate Manager removes the time-consuming manual process of purchasing, uploading, and renewing SSL/TLS certificates.
 # What's Next?
 1. **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
 1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
