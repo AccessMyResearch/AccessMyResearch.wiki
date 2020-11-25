@@ -1,0 +1,1 @@
+The page to document the DynamoDB friends relation, and the networking stories. 
