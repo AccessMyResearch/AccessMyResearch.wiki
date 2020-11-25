@@ -34,7 +34,10 @@ Below is a listing of all developer-facing dependencies (excluding dependencies 
   * [Amazon Cognito](https://aws.amazon.com/cognito) handles creating an account, signing in and signing out as well as authenticating, viewing, deleting, and updating accounts
 * __[AWS-Amplify-Vue](https://docs.amplify.aws/ui-legacy/q/framework/vue) (2.1.3)__
   * A UI toolkit that encapsulates the AWS-Amplify workflows into Vue.js components
-> This dependency has been **deprecated** and should eventually be replaced by [@aws-amplify/ui-vue](https://docs.amplify.aws/ui/q/framework/vue).
+(https://docs.amplify.aws/ui/q/framework/vue).
+> This dependency has been **deprecated** and should eventually be replaced by [@aws-amplify/ui-vue]
+* __[AWS-Certificate-Manager](https://docs.aws.amazon.com/acm/index.html)
+  * AWS Certificate Manager is integral to storing of SSL certificates and putting them to use.
 * __[Firebase](https://firebase.google.com/docs/firestore) (7.24.0)__
   * Firestore from Google Firebase is a database solution currently used as the backend for the messaging system.
 ### Front-End
