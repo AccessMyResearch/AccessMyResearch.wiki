@@ -17,6 +17,7 @@ Cognito is used to easily allow users to create accounts and sign-in directly wi
 > See the documentation with the [Amazon Certificate Manager Guide](https://aws.amazon.com/certificate-manager/getting-started/?nc=sn&loc=7)
 # Secrets Manager
 [Secrets Manager](https://aws.amazon.com/secrets-manager/?nc=sn&loc=1) helps you protect secrets needed to access your applications, services, and IT resources. The service enables you to easily rotate, manage, and retrieve database credentials, API keys, and other secrets throughout their lifecycle.
+> See the documentation with the [Amazon Secrets Manager Guide](https://aws.amazon.com/secrets-manager/getting-started/)
 # What's Next?
 1. **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
 1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
