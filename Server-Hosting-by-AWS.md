@@ -14,6 +14,8 @@ Cognito is used to easily allow users to create accounts and sign-in directly wi
 > See the documentation with the [Amazon Cognito Developer Guide](https://aws.amazon.com/cognito/getting-started)
 # Certificate Manager
 [Certificate Manager](https://aws.amazon.com/certificate-manager/?nc=sn&loc=1) is a service that lets you easily provision, manage, and deploy public and private Secure Sockets Layer/Transport Layer Security (SSL/TLS) certificates for use with AWS services and your internal connected resources. SSL/TLS certificates are used to secure network communications and establish the identity of websites over the Internet as well as resources on private networks. AWS Certificate Manager removes the time-consuming manual process of purchasing, uploading, and renewing SSL/TLS certificates.
+# Secrets Manager
+[Secrets Manager](https://aws.amazon.com/secrets-manager/?nc=sn&loc=1) helps you protect secrets needed to access your applications, services, and IT resources. The service enables you to easily rotate, manage, and retrieve database credentials, API keys, and other secrets throughout their lifecycle.
 # What's Next?
 1. **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
 1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
