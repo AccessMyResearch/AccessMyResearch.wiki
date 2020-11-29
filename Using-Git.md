@@ -11,7 +11,7 @@ To quickly commit your code to the AccessMyResearch repository, it is much easie
 2. Navigate to the local repo you just cloned
    * `cd AccessMyResearch`
 3. **Create a new branch** from the dev branch with whatever name you want. It usually follows the convention <sprint#-sprintfocus>. For example, if it is sprint #1, and you are tasked with creating a messaging window, you might name this branch: *sprint1-message-window*.
-   * `git checkout -b <branch-name> dev`
+   * `git checkout -b <branch-name> origin/dev`
 > Write whatever code you would like to commit to your branch
 4. To **commit to your branch**, just enter this command with a message indicating what your new code is supposed to accomplish.
    * `git commit -am "<Your message>"`
