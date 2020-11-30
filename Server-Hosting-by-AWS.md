@@ -12,9 +12,13 @@ This is the core dependency for the rest of the AWS dependencies. It is not used
 # Cognito
 Cognito is used to easily allow users to create accounts and sign-in directly within in application.
 > See the documentation with the [Amazon Cognito Developer Guide](https://aws.amazon.com/cognito/getting-started)
-# Certificate Manager
+# Certificate Manager and Mkcert
 [Certificate Manager](https://aws.amazon.com/certificate-manager/?nc=sn&loc=1) is a service that lets you easily provision, manage, and deploy public and private Secure Sockets Layer/Transport Layer Security (SSL/TLS) certificates for use with AWS services and your internal connected resources. SSL/TLS certificates are used to secure network communications and establish the identity of websites over the Internet as well as resources on private networks. AWS Certificate Manager removes the time-consuming manual process of purchasing, uploading, and renewing SSL/TLS certificates.
 > See the documentation with the [Amazon Certificate Manager Guide](https://aws.amazon.com/certificate-manager/getting-started/?nc=sn&loc=7)
+
+[Mkcert](https://mkcert.org/) We generate SSL trusted certificates using a simple tool called mkcert, it requires no specific configuration and basic knowledge of CLI is required to use it. mkcert.org is the next step in letting you, not just Mozilla or other browser developers, decide who you trust. We focus on creating and maintaining methods for you to create your own custom list of root certificate authorities that you trust.
+> See the documentation with the [mkcert user guide](https://mkcert.org/)
+
 # Secrets Manager
 [Secrets Manager](https://aws.amazon.com/secrets-manager/?nc=sn&loc=1) helps you protect secrets needed to access your applications, services, and IT resources. The service enables you to easily rotate, manage, and retrieve database credentials, API keys, and other secrets throughout their lifecycle.
 > See the documentation with the [Amazon Secrets Manager Guide](https://aws.amazon.com/secrets-manager/getting-started/)
