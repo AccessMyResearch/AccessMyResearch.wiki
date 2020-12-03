@@ -17,6 +17,11 @@ This is because our web application actually uses the Vue.js framework rather th
   * **Server Code** - `server/app.js`
   * **Docker Server Configuration** - `dockerfile-server`
   * **Node.js Configuration** - `package.json`
+* Python Code
+  * **DOAJ Scraper** - `database_DOAJ.py`
+  * **CORE Scraper** - `database_CORE.py`
+  * **Unpaywall Scraper** - `database_Unpaywall.py`
+  * **Indexer** - `indexer.py`
 * Testing Framework
   * **Tests** - `test/`
   * **Mocks** - `test/__mocks__/`
