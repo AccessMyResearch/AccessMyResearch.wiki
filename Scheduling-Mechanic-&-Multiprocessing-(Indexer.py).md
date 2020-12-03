@@ -1,5 +1,5 @@
 # Introduction
-In Indexer.py, CORE, Unpaywall, and DOAJ database scrapers () are compiled and ran. There is also a scheduling mechanic that is used to rerun the scrapers at 11:59 PM every day. The schedule mechanic is from a python library called **schedule**. 
+In Indexer.py, CORE, Unpaywall, and DOAJ database scrapers ([Python Scrapers](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Python-Scrapers)) are compiled and ran. There is also a scheduling mechanic that is used to rerun the scrapers at 11:59 PM every day. The schedule mechanic is from a python library called **schedule**. 
 
 # Keywords 
 Keywords are stored in line 19:
