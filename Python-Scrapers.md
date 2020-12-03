@@ -12,4 +12,5 @@ All scrapers were designed in a similar manner. The codes are encompassed in a s
 1. Takes in a file name as `keywords` that reads and stores the search words that will be searched on the CORE database.
 1. Next in the file is the Requestor class. This class handles methods such as `request_url`, `get_method_query_request_url`, and `get_up_to_x_pages_of_query`.
 1. Next is the actual API handling. This involves variables such as `endpoint` or `api_key`. Next is to actually call the API Requestor class and get x pages or query.
-1. Once the scraper is done accessing the database, it will now clean the data it received. The data will be removed from 
+1. Once the scraper is done accessing the database, it will now clean the data it received. The data will be removed of properties that currently appear to be unusable.
+1. Once done cleaning, the scrapers will connect to Elasticsearch and add each of the cleaned data into the `amr` index.
