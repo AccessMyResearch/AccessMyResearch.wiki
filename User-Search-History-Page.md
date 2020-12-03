@@ -13,12 +13,19 @@ There are two datas. `searchHistory:[]`, which stores all keyword searches and `
     };`
 
 ## mounted()
+In mounted(), the getSearchHistory() function/method is called to load searchHistory:[] in data(). The reminders is loading settings from localStorage.reminders. 
+
 `      mounted() {
     this.getSearchHistory();
     this.reminders = JSON.parse(localStorage.reminders);
   }`
 
 ## methods
+`reSearch(evt)` will allow users to search for the keywords they clicked in the log. All filters settings are null. 
+`getSearchHistory()` will load the searchHistory: [] data. It will list the searchHistory from most recent search to oldest search. 
+
+`createNotification()` is to load the data of the reminders. 
+
 * reSearch(evt) method: 
 `    reSearch(evt) {
       this.$router
