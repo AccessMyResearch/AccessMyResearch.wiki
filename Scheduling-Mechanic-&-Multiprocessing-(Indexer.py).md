@@ -18,6 +18,8 @@ After runThreads(), elasticsearch is called in order to get all the number of do
         schedule.every().day.at("23:59").do(runThreads) #Rerun the scrapers every 11:59 PM
     except:
         print("Error with scheduling")`
+
+
     `while True: 
         try:
             schedule.run_pending()
