@@ -57,6 +57,10 @@ Below you will find the file structure of the project. Take note of how Vue.js c
 >     |-- babel.config.js
 >     |-- docker-compose.yml
 >     |-- dockerfile
+>     |-- database_Unpaywall.py
+>     |-- database_CORE.py
+>     |-- database_DOAJ.py
+>     |-- indexer.py
 >     |-- package.json
 >     |-- README.md
 >     |-- vue.config
