@@ -58,5 +58,5 @@ This creates a div class for every keyword searched in searchHistory (see #Scrip
 * base-dropdown 
 This is the dropdown menu for the daily, weekly, and monthly for each keyword search. 
 
-* <hr role="separator"... 
+* hr role="separator"... 
 This just creates a horizontal line to separate each keyword search. 
