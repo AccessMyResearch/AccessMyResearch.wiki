@@ -1,3 +1,9 @@
+# Introduction
+Elasticsearch is used to get the articles from each database and display each field corresponding to each article. Filters are also applied to the search to help the user when searching through multiple articles. 
+
+# Files
+The files specifically involving searching, applying filters and displaying results are `src\views\Layout\DashboardNavbar.vue` and `src\views\SearchResults.vue`.
+
 # Methods
 | Method | Description |
 | --- | --- |
