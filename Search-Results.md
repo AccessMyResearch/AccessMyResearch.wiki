@@ -12,3 +12,7 @@ The files specifically involving searching, applying filters and displaying resu
 | queryBuilder() | Receives the different fields from the user and returns an array. |
 | arrayToString() | Joins the array to a string with a comma. |
 | shortenDescription() | Shortens the description up to 250 characters. |
+
+# What's Next?
+1. **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
+1. **[Filters](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Filters)**
