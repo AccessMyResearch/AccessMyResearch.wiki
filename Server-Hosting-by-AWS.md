@@ -26,7 +26,7 @@ Cognito is used to easily allow users to create accounts and sign-in directly wi
 # Elasticsearch on AWS Service
 [Amazon Elasticsearch Service](https://docs.aws.amazon.com/elasticsearch-service/latest/developerguide/what-is-amazon-elasticsearch-service.html) is used to host the elasticsearch instance. 
 > Endpoint: https://search-accessmyresearch-rxbdfxn7frebom3di4du5ld464.us-east-2.es.amazonaws.com
-> Kibana: https://search-accessmyresearch-rxbdfxn7frebom3di4du5ld464.us-east-2.es.amazonaws.com/_plugin/kibana/
+Kibana: https://search-accessmyresearch-rxbdfxn7frebom3di4du5ld464.us-east-2.es.amazonaws.com/_plugin/kibana/
 
 # Elasticsearch Indexer
 [Amazon EC2](https://docs.aws.amazon.com/ec2/index.html) runs the python script used to index the elasticsearch instance. 
