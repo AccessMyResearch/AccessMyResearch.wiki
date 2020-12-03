@@ -22,6 +22,16 @@ Cognito is used to easily allow users to create accounts and sign-in directly wi
 # Secrets Manager
 [Secrets Manager](https://aws.amazon.com/secrets-manager/?nc=sn&loc=1) helps you protect secrets needed to access your applications, services, and IT resources. The service enables you to easily rotate, manage, and retrieve database credentials, API keys, and other secrets throughout their lifecycle.
 > See the documentation with the [Amazon Secrets Manager Guide](https://aws.amazon.com/secrets-manager/getting-started/)
+
+# Elasticsearch on AWS Service
+[Amazon Elasticsearch Service](https://docs.aws.amazon.com/elasticsearch-service/latest/developerguide/what-is-amazon-elasticsearch-service.html) is used to host the elasticsearch instance. 
+> Endpoint: https://search-accessmyresearch-rxbdfxn7frebom3di4du5ld464.us-east-2.es.amazonaws.com
+8:18
+> Kibana: https://search-accessmyresearch-rxbdfxn7frebom3di4du5ld464.us-east-2.es.amazonaws.com/_plugin/kibana/
+
+# Elasticsearch Indexer
+[Amazon EC2](https://docs.aws.amazon.com/ec2/index.html) runs the python script used to index the elasticsearch instance. 
+
 # What's Next?
 1. **[Elasticsearch](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Elasticsearch)**
 1. **[Testing with Jest](https://github.com/AccessMyResearch/AccessMyResearch/wiki/Testing-with-Jest)**
