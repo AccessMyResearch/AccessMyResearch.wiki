@@ -9,10 +9,13 @@ The user Search History page lists the keywords, along with the date (Day Name/M
       reminders: {},
     };`
 ## mounted()
-`    this.getSearchHistory();
-    this.reminders = JSON.parse(localStorage.reminders);`
+`      mounted() {
+    this.getSearchHistory();
+    this.reminders = JSON.parse(localStorage.reminders);
+  }`
 
 ## methods
+* reSearch(evt) method: 
 `    reSearch(evt) {
       this.$router
         .push({
@@ -25,11 +28,13 @@ The user Search History page lists the keywords, along with the date (Day Name/M
         })
         .catch(() => {});
     }, `
+* async getSearchHistory() method: 
 `async getSearchHistory() {
       let history = await axios.get("http://localhost:3000/search");
       this.searchHistory = Object.entries(history.data).slice().reverse();
 }`
 
+* createNotification(id, choice) method: 
 `    createNotification(id, choice) {
       this.reminders[id] = choice;
       localStorage.reminders = JSON.stringify(this.reminders);
