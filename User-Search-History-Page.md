@@ -3,11 +3,15 @@ The user Search History page lists the keywords, along with the date (Day Name/M
 
 # Script
 ## data()
+There are two datas. `searchHistory:[]`, which stores all keyword searches and `reminders:{}`
+`searchHistory:[] ` each element in this data have two indexes. The key (item[0]) and the value (item[1]). The item[1] has **query**, **time**, and **total**. **query** is the keyword searched, **time** is the date the keyword was searched, and **total** is the total results in AMR when the keyword was searched. 
+
 `  data() {
     return {
       searchHistory: [],
       reminders: {},
     };`
+
 ## mounted()
 `      mounted() {
     this.getSearchHistory();
@@ -40,4 +44,12 @@ The user Search History page lists the keywords, along with the date (Day Name/M
       localStorage.reminders = JSON.stringify(this.reminders);
     }`
 
+# Template
+* <div class="col-lg mx-auto form p-4"  v-for="item in searchHistory" :key="item[0]">
+This creates a div class for every keyword searched in searchHistory (see #Script > data()). 
+ 
+* base-dropdown 
+This is the dropdown menu for the daily, weekly, and monthly for each keyword search. 
 
+* <hr role="separator"...> 
+This just creates a horizontal line to separate each keyword search. 
