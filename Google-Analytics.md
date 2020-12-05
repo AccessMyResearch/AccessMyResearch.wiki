@@ -17,3 +17,22 @@ You should be able to find the id on the google analytics page.
 
 After that google analytics should start tracking the website data. 
 
+More information: [Vue analytics](https://github.com/MatteoGabriele/vue-analytics) 
+
+# Custom Event Tracking
+
+To add custom events add this line to where you want the event to occur.
+
+```this.$ga.event('category', 'action', 'label', value)```
+
+* **category** is a required text input typically the object that was interacted with (e.g. 'Video')
+
+* **action** is a required text input typically the type of interaction (e.g. 'play')
+
+* **label** is a optional text input useful for categorizing events (e.g. 'Fall Campaign')
+
+* **value** is a optional integer input use for keeping track of numeric value associated with the event (e.g. 42)
+
+
+More information: [Vue analytics](https://github.com/MatteoGabriele/vue-analytics) , [Google Analytics Events](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)
+
