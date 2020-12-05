@@ -36,5 +36,5 @@ To add custom events add this line to where you want the event to occur.
 * **value** is a optional integer input use for keeping track of numeric value associated with the event (e.g. 42)
 
 
-More information: [Vue analytics](https://github.com/MatteoGabriele/vue-analytics) , [Google Analytics Events](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)
+More information: [Vue analytics events](https://github.com/MatteoGabriele/vue-analytics/blob/master/docs/event-tracking.md) , [Google Analytics Events](https://developers.google.com/analytics/devguides/collection/analyticsjs/events)
 
