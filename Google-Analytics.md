@@ -3,7 +3,9 @@
 
 # Getting Started
 1. install Vue analytics with 
-> npm install vue-analytics
+``` 
+npm install vue-analytics 
+```
 2. put this block of code in your main.js
 ```
 import Vue from 'vue'
