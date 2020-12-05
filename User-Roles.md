@@ -4,6 +4,14 @@ Currently our user roles are handled by [AWS cognito's](https://aws.amazon.com/c
 # Adding more roles
 We can add more roles by creating user groups and adding the user you want to have that role to the corresponding group. An admin can also change users role in the admin page.
 
+Then in the auth-helper.js add the new role to both GroupToRoles and RolesToGroups, near the top. Then add the new user role in userRoles object under AuthHelperRoles and you can also add a new 'isNewRole' function after that based on this example.
+```
+  isExpert: async function (user) {
+        let roles = await AuthHelperRoles.getUserRoles(user);
+        return roles.includes("Expert");
+    }
+```
+
 # Route Guarding
 Route Guarding allows users different functionalities based on their role. This is all being handled in the routes.js file, this is all done before the page load by the beforeEnter function.
 
@@ -31,7 +39,20 @@ This function is placed before the children section of each paths. The function 
 
 More information: [Vue Navigation Guarding](https://router.vuejs.org/guide/advanced/navigation-guards.html#global-before-guards)
 # Authentication
-Authentication is being handled by the ASP.NET back end 
+**Roles authentication** can be done by importing these:
+```
+import { AuthHelperRoles } from "@/util/auth-helper.js";
+import { Auth } from "aws-amplify";
+``` 
+
+and then adding these line of codes:
+```
+let user = await Auth.currentAuthenticatedUser()
+let isExpert = await AuthHelperRoles.isExpert(user);
+```
+if you need to verify the user's role before an action is perform, like in the admin page, that is done mostly by the ASP.NET backed.
+
+For more information refer to the [ASP.NET backend](https://github.com/AccessMyResearch/aspnetcore-api/wiki/Authentication-and-Authorization) page
 
 # Roles
 **Admin**:  Have access to all functionality of the website and the admin page where they can see all the current users and change their user roles.
