@@ -23,3 +23,5 @@ The first command line argument `<-m for minutes | -h for hours | -d for days>` 
 The second command line argument `<delay in units>` describes the amount of the interval in which the scrapers will run.
 
 The third command line argument `<search terms file path>` describes the file path of the search terms. * 
+
+Example run command: `python .\python-scraper\indexer.py -m 1 .\python-scraper\search.json`
